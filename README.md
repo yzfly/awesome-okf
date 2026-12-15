@@ -128,6 +128,7 @@ myokf to-web ./kb -o kb.html
 | [okf-memory/okf-agent-memory](https://github.com/okf-memory/okf-agent-memory) | [![★](https://img.shields.io/github/stars/okf-memory/okf-agent-memory?style=flat&label=%E2%98%85&color=444)](https://github.com/okf-memory/okf-agent-memory/stargazers) | Go | 基于 OKF v0.2 的 Git 原生 Agent 项目记忆:双记忆架构,内存 BM25 检索,内置 MCP server |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | [![★](https://img.shields.io/github/stars/ClickHouse/loom?style=flat&label=%E2%98%85&color=444)](https://github.com/ClickHouse/loom/stargazers) | Python | 自托管智能体记忆：将命名空间导出为 OKF v0.2 Markdown，离线校验，并在写入前预览导入结果。[迁移指南（英文）](https://loom.clickhouse.com/docs/features/integrations/okf#test-agent-memory-portability) |
 | [frypan05/philosopher-OKF](https://github.com/frypan05/philosopher-OKF) | [![★](https://img.shields.io/github/stars/frypan05/philosopher-OKF?style=flat&label=%E2%98%85&color=444)](https://github.com/frypan05/philosopher-OKF/stargazers) | Skill | 把任意主题讲成一页论文风格 HTML 学习页的 Agent Skill,知识以 OKF v0.2 bundle 存放 |
+| [okforest/cli](https://github.com/okforest/cli) | [![★](https://img.shields.io/github/stars/okforest/cli?style=flat&label=%E2%98%85&color=444)](https://github.com/okforest/cli/stargazers) | TS | 确定性的 OKF 校验、清点与脚手架工具（`npx okforest validate .`），另有 [GitHub Action](https://github.com/okforest/validate-action)。同一套代码也运行在 [OKForest](https://www.okforest.ai)：托管的 OKF 知识树浏览应用与 MCP 服务（商业服务；与 OKF 规范或 Google 无隶属）。 |
 
 ## 这个仓库本身
 
